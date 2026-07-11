@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Buffalo Barber Shop – Classic haircuts, beard trims, and hot towel shaves in Canyon, TX. Walk-ins welcome. Tue–Fri 8:30–5:30, Sat 8–4." />
+    <title>Buffalo Barber Shop | Canyon, TX</title>
+
+    <!-- Google Fonts: Playfair Display + Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+    <!-- Font Awesome 6 (free) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+    <!-- ===== NAVIGATION ===== -->
+    <header class="site-header" id="siteHeader">
+        <div class="container header__inner">
+            <a href="#" class="header__logo">
+                <span class="logo-icon"><i class="fas fa-cut"></i></span>
+                <span class="logo-text">Buffalo Barber Shop</span>
+            </a>
+            <nav class="header__nav" id="mainNav" aria-label="Main navigation">
+                <ul class="nav__list">
+                    <li><a href="#services" class="nav__link">Services</a></li>
+                    <li><a href="#about" class="nav__link">About</a></li>
+                    <li><a href="#hours" class="nav__link">Hours</a></li>
+                    <li><a href="#contact" class="nav__link">Contact</a></li>
+                    <li><a href="tel:+18066553742" class="nav__cta btn btn--primary btn--sm">(806) 655-3742</a></li>
+                </ul>
+            </nav>
+            <button class="header__toggle" id="navToggle" aria-label="Menu" aria-expanded="false">
+                <span class="toggle-bar"></span>
+                <span class="toggle-bar"></span>
+                <span class="toggle-bar"></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- ===== HERO ===== -->
+        <section class="hero" id="hero">
+            <div class="hero__overlay"></div>
+            <div class="container hero__content">
+                <p class="hero__badge"><i class="fas fa-location-dot"></i> 2319 4th Ave, Canyon, TX</p>
+                <h1 class="hero__title">Buffalo Barber Shop</h1>
+                <p class="hero__subtitle">Classic cuts &amp; straight-razor shaves — no frills, just good work.</p>
+                <div class="hero__actions">
+                    <a href="tel:+18066553742" class="btn btn--primary btn--lg">
+                        <i class="fas fa-phone"></i> Call (806) 655-3742
+                    </a>
+                    <a href="#services" class="btn btn--outline btn--lg">Our Services</a>
+                </div>
+            </div>
+            <a href="#services" class="hero__scroll" aria-label="Scroll down">
+                <i class="fas fa-chevron-down"></i>
+            </a>
+        </section>
+
+        <!-- ===== SERVICES ===== -->
+        <section class="services section" id="services">
+            <div class="container">
+                <div class="section__header">
+                    <span class="section__label">What we offer</span>
+                    <h2 class="section__title">Straightforward grooming, done right</h2>
+                    <p class="section__desc">Walk-ins welcome. No appointments needed — just come on in and take a seat.</p>
+                </div>
+                <div class="services__grid">
+
+                    <article class="service-card">
+                        <div class="service-card__icon">
+                            <i class="fas fa-scissors"></i>
+                        </div>
+                        <h3 class="service-card__title">Classic Haircuts</h3>
+                        <p class="service-card__desc">Fades, tapers, clipper cuts, or scissor work — whatever style you're after, we'll get it right.</p>
+                    </article>
+
+                    <article class="service-card">
+                        <div class="service-card__icon">
+                            <i class="fas fa-razor"></i>
+                        </div>
+                        <h3 class="service-card__title">Beard Trims &amp; Shaves</h3>
+                        <p class="service-card__desc">Straight-razor lineup, hot towel, and a precision trim. Clean edges, no rush.</p>
+                    </article>
+
+                    <article class="service-card">
+                        <div class="service-card__icon">
+                            <i class="fas fa-child"></i>
+                        </div>
+                        <h3 class="service-card__title">Kids' Cuts</h3>
+                        <p class="service-card__desc">We're patient with the little ones. Affordable cuts that keep the whole family coming back.</p>
+                    </article>
+
+                    <article class="service-card">
+                        <div class="service-card__icon">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <h3 class="service-card__title">Senior &amp; Military Cuts</h3>
+                        <p class="service-card__desc">Traditional styles done the old way. Discounts available for seniors and active military.</p>
+                    </article>
+
+                    <article class="service-card">
+                        <div class="service-card__icon">
+                            <i class="fas fa-water"></i>
+                        </div>
+                        <h3 class="service-card__title">Hot Towel Treatments</h3>
+                        <p class="service-card__desc">A steaming towel, a little quiet, and a clean finish. Part of every straight-razor shave.</p>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== ABOUT / TRUST ===== -->
+        <section class="about section" id="about">
+            <div class="container">
+                <div class="about__grid">
+                    <div class="about__visual">
+                        <img src="assets/images/about.jpg" alt="Barber at work in Buffalo Barber Shop" class="about__img" loading="lazy" />
+                    </div>
+                    <div class="about__content">
+                        <span class="section__label">About the shop</span>
+                        <h2 class="section__title">A seat and a straight razor</h2>
+                        <p class="about__text">
+                            Buffalo Barber Shop sits on 4th Avenue in Canyon — the kind of place where the clippers are running
+                            and the conversation flows easy. No appointments, no fuss. Just walk in, tell 'em what you want,
+                            and leave looking sharper than you came in.
+                        </p>
+                        <ul class="about__list">
+                            <li><i class="fas fa-check"></i> Friendly, experienced barbers who remember regulars</li>
+                            <li><i class="fas fa-check"></i> Clean, relaxed atmosphere</li>
+                            <li><i class="fas fa-check"></i> Fair prices — no upselling, no surprises</li>
+                            <li><i class="fas fa-check"></i> Walk-ins always welcome</li>
+                        </ul>
+
+                        <!-- Review snippets -->
+                        <div class="review-snippets">
+                            <figure class="review">
+                                <blockquote>
+                                    "Good people, and they do it how I've always had it done. I've been coming here for years and wouldn't go anywhere else."
+                                </blockquote>
+                                <figcaption>&mdash; Long-time customer</figcaption>
+                            </figure>
+                            <figure class="review">
+                                <blockquote>
+                                    "Brought my 7-year-old in and was a little nervous — they were great with him. 100 out of 10, he looked sharp and had a smile on his face."
+                                </blockquote>
+                                <figcaption>&mdash; Happy parent</figcaption>
+                            </figure>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== HOURS ===== -->
+        <section class="hours section" id="hours">
+            <div class="container">
+                <div class="section__header">
+                    <span class="section__label">When to come by</span>
+                    <h2 class="section__title">Open six days a week</h2>
+                    <p class="section__desc">No appointment necessary — just walk in during our regular hours.</p>
+                </div>
+                <div class="hours__card">
+                    <div class="hours__row">
+                        <span class="hours__day">Monday</span>
+                        <span class="hours__time hours__time--closed">Closed</span>
+                    </div>
+                    <div class="hours__row">
+                        <span class="hours__day">Tuesday</span>
+                        <span class="hours__time">8:30 AM – 5:30 PM</span>
+                    </div>
+                    <div class="hours__row">
+                        <span class="hours__day">Wednesday</span>
+                        <span class="hours__time">8:30 AM – 5:30 PM</span>
+                    </div>
+                    <div class="hours__row">
+                        <span class="hours__day">Thursday</span>
+                        <span class="hours__time">8:30 AM – 5:30 PM</span>
+                    </div>
+                    <div class="hours__row">
+                        <span class="hours__day">Friday</span>
+                        <span class="hours__time">8:30 AM – 5:30 PM</span>
+                    </div>
+                    <div class="hours__row">
+                        <span class="hours__day">Saturday</span>
+                        <span class="hours__time">8:00 AM – 4:00 PM</span>
+                    </div>
+                    <div class="hours__row">
+                        <span class="hours__day">Sunday</span>
+                        <span class="hours__time hours__time--closed">Closed</span>
+                    </div>
+                </div>
+                <p class="hours__note">
+                    <i class="fas fa-info-circle"></i>
+                    Walk-ins only — first come, first served. If it's close to closing time, give us a call to make sure we can fit you in.
+                </p>
+            </div>
+        </section>
+
+        <!-- ===== CONTACT / CTA ===== -->
+        <section class="contact section" id="contact">
+            <div class="container">
+                <div class="contact__grid">
+                    <div class="contact__info">
+                        <span class="section__label">Get in touch</span>
+                        <h2 class="section__title">Stop by or give us a ring</h2>
+                        <p class="contact__text">Whether you need a quick trim or the full treatment, we're here.</p>
+
+                        <div class="contact__details">
+                            <div class="contact__item">
+                                <i class="fas fa-phone"></i>
+                                <div>
+                                    <strong>Phone</strong>
+                                    <a href="tel:+18066553742">(806) 655-3742</a>
+                                </div>
+                            </div>
+                            <div class="contact__item">
+                                <i class="fas fa-location-dot"></i>
+                                <div>
+                                    <strong>Address</strong>
+                                    <address>2319 4th Ave<br />Canyon, TX 79015</address>
+                                </div>
+                            </div>
+                        </div>
+
+                        <a href="tel:+18066553742" class="btn btn--primary btn--lg contact__call-btn">
+                            <i class="fas fa-phone"></i> Call (806) 655-3742
+                        </a>
+                    </div>
+
+                    <div class="contact__form-wrap">
+                        <form class="contact__form" id="contactForm" novalidate>
+                            <h3 class="form__title">Send us a message</h3>
+                            <div class="form__group">
+                                <label for="formName" class="form__label">Name</label>
+                                <input type="text" id="formName" name="name" class="form__input" placeholder="Your name" required />
+                            </div>
+                            <div class="form__group">
+                                <label for="formEmail" class="form__label">Email</label>
+                                <input type="email" id="formEmail" name="email" class="form__input" placeholder="you@example.com" required />
+                            </div>
+                            <div class="form__group">
+                                <label for="formMessage" class="form__label">Message</label>
+                                <textarea id="formMessage" name="message" class="form__input form__textarea" rows="4" placeholder="When would you like to stop in?" required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn--primary btn--lg form__submit">
+                                Send Message <i class="fas fa-arrow-right"></i>
+                            </button>
+                            <p class="form__disclaimer">We'll get back to you as soon as we can. Walk-ins always welcome too.</p>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="site-footer">
+        <div class="container footer__inner">
+            <div class="footer__brand">
+                <span class="logo-icon"><i class="fas fa-cut"></i></span>
+                <span class="logo-text">Buffalo Barber Shop</span>
+            </div>
+            <div class="footer__info">
+                <p><i class="fas fa-location-dot"></i> 2319 4th Ave, Canyon, TX 79015</p>
+                <p><i class="fas fa-phone"></i> <a href="tel:+18066553742">(806) 655-3742</a></p>
+            </div>
+            <p class="footer__copy">&copy; 2026 Buffalo Barber Shop. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
